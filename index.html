@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamiczna Strona z JSON - Pogoda i Prognoza</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<div id="left">
+    <h2>Pobierz dane pogodowe</h2>
+    <input type="text" id="cityInput" placeholder="Wpisz nazwę miasta..." />
+
+    <div class="button-container">
+        <button id="fetchBtn">Pobierz aktualną pogodę</button>
+        <button id="fetchForecastBtn">Pobierz prognozę 5-dniową</button>
+    </div>
+
+    <p>Status pogody: <span id="status">Gotowy do wyszukiwania</span></p>
+    <p>Status prognozy: <span id="forecastStatus">-</span></p>
+
+
+
+    <div id="forecast-container">
+        <h3>Prognoza 5-dniowa:</h3>
+        <div id="forecast-days"></div>
+    </div>
+</div>
+
+<div id="right">
+    <h2>Aktualna pogoda</h2>
+    <img id="icon" src="" alt="Ikona pogodowa" style="display: none;" />
+    <div id="weather-description">
+        <h3 id="weather-main"></h3>
+        <p id="textOutput">Tutaj pojawi się opis pogody.</p>
+    </div>
+    <div id="weather-info" style="display: none;">
+        <h3>Szczegóły pogodowe:</h3>
+        <div class="weather-item"><strong>Miasto:</strong> <span id="city-name"></span></div>
+        <div class="weather-item"><strong>Temperatura:</strong> <span id="temperature"></span>°C</div>
+        <div class="weather-item"><strong>Odczuwalna:</strong> <span id="feels-like"></span>°C</div>
+        <div class="weather-item"><strong>Wilgotność:</strong> <span id="humidity"></span>%</div>
+        <div class="weather-item"><strong>Ciśnienie:</strong> <span id="pressure"></span> hPa</div>
+        <div class="weather-item"><strong>Wiatr:</strong> <span id="wind-speed"></span> m/s</div>
+        <div class="weather-item"><strong>Zachmurzenie:</strong> <span id="clouds"></span>%</div>
+    </div>
+</div>
+
+<script src="Script.js"></script>
+
+</body>
+</html>

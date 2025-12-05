@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+#left, #right {
+    flex: 1;
+    padding: 20px;
+    overflow: auto;
+    border-right: 1px solid #ccc;
+}
+#right {
+    border-right: none;
+    background-color: #f9f9f9;
+}
+#icon {
+    width: 128px;
+    height: 128px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+#weather-info {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.weather-item {
+    margin: 8px 0;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+.weather-item:last-child {
+    border-bottom: none;
+}
+#fetchBtn, #fetchForecastBtn {
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+#fetchBtn {
+    background-color: #4CAF50;
+}
+#fetchBtn:hover {
+    background-color: #45a049;
+}
+#fetchForecastBtn {
+    background-color: #2196F3;
+}
+#fetchForecastBtn:hover {
+    background-color: #0b7dda;
+}
+#cityInput {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+.button-container {
+    margin: 15px 0;
+}
+h2 {
+    color: #333;
+}
+h3 {
+    color: #555;
+    margin-top: 20px;
+}
+#status, #forecastStatus {
+    font-weight: bold;
+    color: #666;
+    margin: 10px 0;
+    padding: 5px;
+    border-radius: 4px;
+}
+.success { color: green; }
+.error { color: red; }
+.loading { color: orange; }
+
+
+#forecast-container {
+    margin-top: 20px;
+    display: none;
+}
+.forecast-day {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.day-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+.day-date {
+    font-weight: bold;
+    font-size: 16px;
+}
+.day-temp {
+    font-size: 18px;
+    color: #2196F3;
+}
+.forecast-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+.forecast-detail {
+    font-size: 14px;
+}
+.forecast-detail span {
+    color: #666;
+}
+.weather-icon-small {
+    width: 40px;
+    height: 40px;
+}
